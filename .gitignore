@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# ACE engine runtime state
+.ace/
+
+# Logs and OS cruft
+*.log
+.DS_Store
